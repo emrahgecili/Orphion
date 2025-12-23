@@ -1,0 +1,16 @@
+# R / Shiny
+.Rhistory
+.RData
+.Rproj.user/
+.Rproj
+
+# Secrets
+.Renviron
+.env
+
+# Deployment
+rsconnect/
+
+# OS
+.DS_Store
+Thumbs.db
